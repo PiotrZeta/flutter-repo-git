@@ -5,7 +5,12 @@ class Header extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Placeholder - implemented in feature/header
-    return const Text('Header');
+    return const Padding(
+      padding: EdgeInsets.all(16),
+      child: Text(
+        'Scan Inventory',
+        style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700),
+      ),
+    );
   }
 }
