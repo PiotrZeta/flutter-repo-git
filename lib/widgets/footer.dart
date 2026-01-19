@@ -5,7 +5,12 @@ class Footer extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Placeholder - implemented in feature/footer
-    return const Text('Footer');
+    return const Padding(
+      padding: EdgeInsets.all(16),
+      child: Text(
+        '© 2026 Piotr Zdebel',
+        style: TextStyle(fontSize: 12),
+      ),
+    );
   }
 }
